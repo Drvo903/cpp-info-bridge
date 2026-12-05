@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:08:02.434918+00:00",
+  "updated_at": "2026-12-05T21:18:28.449457+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -39,23 +39,23 @@
   "warnings": {},
   "keyword_counts": {
     "杭州": {
-      "total_reported": 37,
-      "fetched": 37,
+      "total_reported": 33,
+      "fetched": 33,
       "truncated": false
     },
     "上海": {
-      "total_reported": 38,
-      "fetched": 38,
+      "total_reported": 36,
+      "fetched": 36,
       "truncated": false
     },
     "南京": {
-      "total_reported": 2,
-      "fetched": 2,
+      "total_reported": 1,
+      "fetched": 1,
       "truncated": false
     },
     "苏州": {
-      "total_reported": 1,
-      "fetched": 1,
+      "total_reported": 0,
+      "fetched": 0,
       "truncated": false
     },
     "宁波": {
@@ -104,8 +104,8 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 176,
-      "fetched": 176,
+      "total_reported": 164,
+      "fetched": 164,
       "truncated": false
     },
     "TRPG": {
@@ -169,8 +169,8 @@
       "truncated": false
     },
     "SLO": {
-      "total_reported": 3,
-      "fetched": 3,
+      "total_reported": 2,
+      "fetched": 2,
       "truncated": false
     },
     "SlashOnly": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 199
+  "event_count": 185
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:54:40.974765+00:00",
+  "updated_at": "2026-12-06T21:19:17.692868+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -39,13 +39,13 @@
   "warnings": {},
   "keyword_counts": {
     "杭州": {
-      "total_reported": 33,
-      "fetched": 33,
+      "total_reported": 31,
+      "fetched": 31,
       "truncated": false
     },
     "上海": {
-      "total_reported": 36,
-      "fetched": 36,
+      "total_reported": 33,
+      "fetched": 33,
       "truncated": false
     },
     "南京": {
@@ -104,8 +104,8 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 164,
-      "fetched": 164,
+      "total_reported": 156,
+      "fetched": 156,
       "truncated": false
     },
     "TRPG": {
@@ -139,18 +139,18 @@
       "truncated": false
     },
     "型月": {
-      "total_reported": 3,
-      "fetched": 3,
+      "total_reported": 2,
+      "fetched": 2,
       "truncated": false
     },
     "月姬": {
-      "total_reported": 3,
-      "fetched": 3,
+      "total_reported": 2,
+      "fetched": 2,
       "truncated": false
     },
     "Fate": {
-      "total_reported": 3,
-      "fetched": 3,
+      "total_reported": 2,
+      "fetched": 2,
       "truncated": false
     },
     "白色相簿": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 185
+  "event_count": 175
 }

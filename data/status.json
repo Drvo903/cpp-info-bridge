@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:59:44.921631+00:00",
+  "updated_at": "2026-12-09T00:07:49.649712+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -104,8 +104,8 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 162,
-      "fetched": 162,
+      "total_reported": 165,
+      "fetched": 165,
       "truncated": false
     },
     "TRPG": {
@@ -179,8 +179,8 @@
       "truncated": false
     },
     "欧美同人": {
-      "total_reported": 5,
-      "fetched": 5,
+      "total_reported": 6,
+      "fetched": 6,
       "truncated": false
     },
     "冬日来信": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 182
+  "event_count": 185
 }

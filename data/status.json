@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:11:34.099267+00:00",
+  "updated_at": "2026-12-11T06:37:40.992760+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -104,8 +104,8 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 169,
-      "fetched": 169,
+      "total_reported": 171,
+      "fetched": 171,
       "truncated": false
     },
     "TRPG": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 190
+  "event_count": 192
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:37:40.992760+00:00",
+  "updated_at": "2026-12-12T06:34:41.390293+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -44,8 +44,8 @@
       "truncated": false
     },
     "上海": {
-      "total_reported": 36,
-      "fetched": 36,
+      "total_reported": 37,
+      "fetched": 37,
       "truncated": false
     },
     "南京": {
@@ -104,8 +104,8 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 171,
-      "fetched": 171,
+      "total_reported": 173,
+      "fetched": 173,
       "truncated": false
     },
     "TRPG": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 192
+  "event_count": 194
 }

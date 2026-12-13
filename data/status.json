@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:34:41.390293+00:00",
+  "updated_at": "2026-12-13T05:14:33.161164+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -104,8 +104,8 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 173,
-      "fetched": 173,
+      "total_reported": 169,
+      "fetched": 169,
       "truncated": false
     },
     "TRPG": {
@@ -139,18 +139,18 @@
       "truncated": false
     },
     "型月": {
-      "total_reported": 2,
-      "fetched": 2,
+      "total_reported": 1,
+      "fetched": 1,
       "truncated": false
     },
     "月姬": {
-      "total_reported": 2,
-      "fetched": 2,
+      "total_reported": 1,
+      "fetched": 1,
       "truncated": false
     },
     "Fate": {
-      "total_reported": 2,
-      "fetched": 2,
+      "total_reported": 1,
+      "fetched": 1,
       "truncated": false
     },
     "白色相簿": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 194
+  "event_count": 190
 }

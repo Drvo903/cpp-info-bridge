@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:35:26.687106+00:00",
+  "updated_at": "2026-12-22T19:55:38.639235+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -39,8 +39,8 @@
   "warnings": {},
   "keyword_counts": {
     "杭州": {
-      "total_reported": 35,
-      "fetched": 35,
+      "total_reported": 36,
+      "fetched": 36,
       "truncated": false
     },
     "上海": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 191
+  "event_count": 192
 }

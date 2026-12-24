@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T07:27:35.668845+00:00",
-  "collector_status": "partial",
+  "updated_at": "2026-12-24T19:32:27.034853+00:00",
+  "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
   "queried_keywords": [
@@ -35,16 +35,8 @@
     "欧美同人",
     "冬日来信"
   ],
-  "failed_keywords": [
-    "宁波",
-    "金华",
-    "Fate"
-  ],
-  "warnings": {
-    "宁波": "The read operation timed out",
-    "金华": "The read operation timed out",
-    "Fate": "The read operation timed out"
-  },
+  "failed_keywords": [],
+  "warnings": {},
   "keyword_counts": {
     "杭州": {
       "total_reported": 37,
@@ -64,6 +56,11 @@
     "苏州": {
       "total_reported": 1,
       "fetched": 1,
+      "truncated": false
+    },
+    "宁波": {
+      "total_reported": 2,
+      "fetched": 2,
       "truncated": false
     },
     "无锡": {
@@ -91,6 +88,11 @@
       "fetched": 1,
       "truncated": false
     },
+    "金华": {
+      "total_reported": 0,
+      "fetched": 0,
+      "truncated": false
+    },
     "湖州": {
       "total_reported": 0,
       "fetched": 0,
@@ -102,8 +104,8 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 173,
-      "fetched": 173,
+      "total_reported": 174,
+      "fetched": 174,
       "truncated": false
     },
     "TRPG": {
@@ -146,6 +148,11 @@
       "fetched": 1,
       "truncated": false
     },
+    "Fate": {
+      "total_reported": 1,
+      "fetched": 1,
+      "truncated": false
+    },
     "白色相簿": {
       "total_reported": 0,
       "fetched": 0,
@@ -172,8 +179,8 @@
       "truncated": false
     },
     "欧美同人": {
-      "total_reported": 5,
-      "fetched": 5,
+      "total_reported": 6,
+      "fetched": 6,
       "truncated": false
     },
     "冬日来信": {
@@ -182,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 195
+  "event_count": 197
 }

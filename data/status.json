@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:18:02.725822+00:00",
+  "updated_at": "2026-12-27T18:29:31.744900+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -44,8 +44,8 @@
       "truncated": false
     },
     "上海": {
-      "total_reported": 30,
-      "fetched": 30,
+      "total_reported": 27,
+      "fetched": 27,
       "truncated": false
     },
     "南京": {
@@ -104,13 +104,13 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 172,
-      "fetched": 172,
+      "total_reported": 168,
+      "fetched": 168,
       "truncated": false
     },
     "TRPG": {
-      "total_reported": 2,
-      "fetched": 2,
+      "total_reported": 1,
+      "fetched": 1,
       "truncated": false
     },
     "Galgame": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 192
+  "event_count": 185
 }

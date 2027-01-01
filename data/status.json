@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:25:54.096945+00:00",
+  "updated_at": "2027-01-01T20:52:58.024191+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -39,13 +39,13 @@
   "warnings": {},
   "keyword_counts": {
     "杭州": {
-      "total_reported": 37,
-      "fetched": 37,
+      "total_reported": 36,
+      "fetched": 36,
       "truncated": false
     },
     "上海": {
-      "total_reported": 27,
-      "fetched": 27,
+      "total_reported": 23,
+      "fetched": 23,
       "truncated": false
     },
     "南京": {
@@ -104,8 +104,8 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 176,
-      "fetched": 176,
+      "total_reported": 165,
+      "fetched": 165,
       "truncated": false
     },
     "TRPG": {
@@ -114,8 +114,8 @@
       "truncated": false
     },
     "Galgame": {
-      "total_reported": 1,
-      "fetched": 1,
+      "total_reported": 0,
+      "fetched": 0,
       "truncated": false
     },
     "美少女游戏": {
@@ -124,8 +124,8 @@
       "truncated": false
     },
     "视觉小说": {
-      "total_reported": 1,
-      "fetched": 1,
+      "total_reported": 0,
+      "fetched": 0,
       "truncated": false
     },
     "Key": {
@@ -169,8 +169,8 @@
       "truncated": false
     },
     "SLO": {
-      "total_reported": 2,
-      "fetched": 2,
+      "total_reported": 1,
+      "fetched": 1,
       "truncated": false
     },
     "SlashOnly": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 193
+  "event_count": 182
 }

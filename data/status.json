@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:45:58.344717+00:00",
+  "updated_at": "2027-01-02T18:57:38.992490+00:00",
   "collector_status": "ok",
   "source": "CPP official eventMainListV2 endpoint (unofficial access)",
   "api_url": "https://www.allcpp.cn/allcpp/event/eventMainListV2.do",
@@ -39,13 +39,13 @@
   "warnings": {},
   "keyword_counts": {
     "杭州": {
-      "total_reported": 36,
-      "fetched": 36,
+      "total_reported": 33,
+      "fetched": 33,
       "truncated": false
     },
     "上海": {
-      "total_reported": 23,
-      "fetched": 23,
+      "total_reported": 22,
+      "fetched": 22,
       "truncated": false
     },
     "南京": {
@@ -59,8 +59,8 @@
       "truncated": false
     },
     "宁波": {
-      "total_reported": 2,
-      "fetched": 2,
+      "total_reported": 1,
+      "fetched": 1,
       "truncated": false
     },
     "无锡": {
@@ -84,8 +84,8 @@
       "truncated": false
     },
     "温州": {
-      "total_reported": 1,
-      "fetched": 1,
+      "total_reported": 0,
+      "fetched": 0,
       "truncated": false
     },
     "金华": {
@@ -104,8 +104,8 @@
       "truncated": false
     },
     "ONLY": {
-      "total_reported": 165,
-      "fetched": 165,
+      "total_reported": 150,
+      "fetched": 150,
       "truncated": false
     },
     "TRPG": {
@@ -174,13 +174,13 @@
       "truncated": false
     },
     "SlashOnly": {
-      "total_reported": 2,
-      "fetched": 2,
+      "total_reported": 1,
+      "fetched": 1,
       "truncated": false
     },
     "欧美同人": {
-      "total_reported": 5,
-      "fetched": 5,
+      "total_reported": 3,
+      "fetched": 3,
       "truncated": false
     },
     "冬日来信": {
@@ -189,5 +189,5 @@
       "truncated": false
     }
   },
-  "event_count": 182
+  "event_count": 166
 }
